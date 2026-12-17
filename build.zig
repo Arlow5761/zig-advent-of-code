@@ -4,7 +4,7 @@ pub fn build(b: *std.Build) void {
     const target = b.standardTargetOptions(.{});
     const optimize = b.standardOptimizeOption(.{});
 
-    inline for (1..2) |day| {
+    inline for (1..3) |day| {
         const exe_name = std.fmt.comptimePrint("day{d:0>2}", .{day});
         const exe_root = std.fmt.comptimePrint("src/{d:0>2}/main.zig", .{day});
         const exe_run = std.fmt.comptimePrint("Run day {d}", .{day});
